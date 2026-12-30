@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>逆生之潮 · THE INVERTED TIDE</title>
+
+  
+  <meta name="description" content="学生原创魔法世界设计作品展示站" />
+
+  
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="site-header">
+    
+    <a class="logo" href="#top">
+      <img id="siteLogo" src="star.svg" alt="站点 Logo" />
+      <span>逆生之潮</span>
+    </a>
+    <nav aria-label="主导航">
+      <a href="#world">世界架构</a>
+      <a href="#scenes">场景设计</a>
+      <a href="#characters">角色设计</a>
+      <a href="#ui">游戏界面</a><a href="#video">宣传视频</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    
+    <section class="hero">
+      
+      <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+      <button class="hero-replace" type="button" id="heroReplace">✎ 替换背景</button>
+      <input type="file" id="heroFile" accept="image/*" hidden />
+
+      <p class="eyebrow">T H E　 I N V E R T E D　 T I D E</p>
+      
+      <h1 aria-label="逆生之潮"><img src="tide-script.png" alt="逆生之潮" width="724" height="218" style="display:block;width:100%;height:auto"></h1>
+      <p class="lead">在莱缇亚，沿着晶石的微光，从月牙港湾潜入海底神龛。</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#world">进入世界</a>
+        <a class="btn ghost" href="#video">观看宣传片</a>
+      </div>
+      <p class="scroll-hint">向下滚动探索 ↓</p>
+    </section>
+
+    
+    <section id="world" class="section">
+      <div class="section-head">
+        
+        <div class="section-banner" id="bannerWorld">
+          <img src="12.jpg" alt="世界架构标题头图" />
+          <div class="banner-shade"></div>
+          <div class="banner-title">
+            <span class="num">01</span>
+            <h2>世界架构</h2>
+            <p>维尔萨星球上的群岛之国 · 莱缇亚</p>
+          </div>
+          <button class="banner-replace" type="button" data-banner="bannerWorld">✎ 替换头图</button>
+          <input class="banner-file" type="file" accept="image/*" data-banner="bannerWorld" hidden />
+        </div>
+      </div>
+
+      <div class="world-grid">
+        <div class="world-text">
+          
+          <p class="world-summary">在莱缇亚，出海和下矿井是两种常见的谋生方式。阿卡夏在港口长大，却对脚下的岩层格外好奇。一次夜探矿洞，她遇见了来自异星的凯恩。</p>
+
+          
+          <p class="world-keywords-label">世界关键词</p>
+          <div class="world-keywords"><span>群岛</span><span>航运</span><span>魔导矿物</span><span>地方信仰</span></div>
+          
+
+          
+          
+          <div class="world-dims">
+            <details class="world-dim">
+              <summary><strong>地理</strong>：世界长什么样？</summary>
+              <div class="world-dim-body">
+                <p>莱缇亚是维尔萨上一个温暖湿润的群岛国，也是阿卡夏的故乡。沿岸的城镇围着港口生长，往岛屿腹地走，山间分布着矿区、工坊和研究所。</p>
+              </div>
+            </details>
+            <details class="world-dim">
+              <summary><strong>生物</strong>：谁生活在这里？</summary>
+              <div class="world-dim-body">
+                <p>人类是莱缇亚唯一建立了完整文明的物种。岛上有些动物善于学习和记忆，也能判断周围环境的变化，但尚未形成独立的语言和社会制度。</p>
+              </div>
+            </details>
+            <details class="world-dim">
+              <summary><strong>魔法</strong>：世界如何运转？</summary>
+              <div class="world-dim-body">
+                <p>魔力在空气、水体和岩层中流动，本身没有固定的元素属性。魔导晶体将环境中的魔力聚集起来，稳定地传入人体经脉。人再通过术式控制魔力，产生俗称为火、水、风等的魔法现象。</p>
+              </div>
+            </details>
+            <details class="world-dim">
+              <summary><strong>科技</strong>：世界用什么工具？</summary>
+              <div class="world-dim-body">
+                <p>莱缇亚正从传统矿业走向魔导工业。矿井里铺有轨道，工坊用上了魔导照明，研究所也能培育晶体。自动化和远距离通信仍在起步，人们依旧乘帆船往来，用纸笔记录矿样。</p>
+              </div>
+            </details>
+            <details class="world-dim">
+              <summary><strong>文化</strong>：世界如何生活？</summary>
+              <div class="world-dim-body">
+                <p>在海边，人们出海捕鱼、运货。在山里，人们下井采矿。两地都盼着远行的人平安回来。矿区还有一种特别的习惯，叫作「等待」。天然魔导矿物会缓慢再生，矿工们因此分区轮采，定期休采，长期观察矿脉的恢复情况。</p>
+              </div>
+            </details>
+            <details class="world-dim">
+              <summary><strong>形而上</strong>：世界相信什么？</summary>
+              <div class="world-dim-body">
+                <p>船员出海前祭拜航海神，矿工下井前向矿山守护神祈求平安，工匠也会在工作台旁安放神像。莱缇亚没有统一的宗教，也没有公认的唯一创世神。人们可以敬奉多位神祇，也可以没有信仰。</p>
+              </div>
+            </details>
+          </div>
+          
+        </div>
+
+        
+        <figure class="media-card lightbox-item">
+          <img src="12.jpg" alt="月牙港湾 · 白石拱廊与潮汐晶塔" /><figcaption>月牙港湾 · 白石拱廊与潮汐晶塔</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    
+    <section id="scenes" class="section">
+      <div class="section-head">
+        <div class="section-banner" id="bannerScenes">
+          <img src="7.jpg" alt="场景设计标题头图" />
+          <div class="banner-shade"></div>
+          <div class="banner-title">
+            <span class="num">02</span>
+            <h2>场景设计</h2>
+            <p>沿海图上的编号，探访港湾、研究所和水下遗迹。</p>
+          </div>
+          <button class="banner-replace" type="button" data-banner="bannerScenes">✎ 替换头图</button>
+          <input class="banner-file" type="file" accept="image/*" data-banner="bannerScenes" hidden />
+        </div>
+      </div>
+
+      
+      <div class="scene-map">
+        <img src="map.jpg" alt="场景地图" />
+        <a class="map-pin" href="#scene-1" style="left:45%;top:42%">1</a>
+        <a class="map-pin" href="#scene-2" style="left:60%;top:12%">2</a>
+        <a class="map-pin" href="#scene-3" style="left:70%;top:18%">3</a>
+        <a class="map-pin" href="#scene-4" style="left:32%;top:78%">4</a>
+      </div>
+
+      
+      
+      <div class="gallery duo"><figure class="card lightbox-item" id="scene-1" data-desc="新月与水晶塔"><img loading="lazy" src="12.jpg" alt="月牙港湾"><figcaption><span>月牙港湾</span><small>新月与水晶塔</small></figcaption></figure><figure class="card lightbox-item" id="scene-2" data-desc="临海的玻璃穹顶"><img loading="lazy" src="10.jpg" alt="矿石研究所"><figcaption><span>矿石研究所</span><small>临海的玻璃穹顶</small></figcaption></figure><figure class="card lightbox-item" id="scene-3" data-desc="水面下的阶梯"><img loading="lazy" src="9.jpg" alt="研究所内庭"><figcaption><span>研究所内庭</span><small>水面下的阶梯</small></figcaption></figure><figure class="card lightbox-item" id="scene-4" data-desc="沉入海中的回廊"><img loading="lazy" src="7.jpg" alt="海底神龛"><figcaption><span>海底神龛</span><small>沉入海中的回廊</small></figcaption></figure><figure class="card lightbox-item"  data-desc="明暗与色彩"><img loading="lazy" src="8.jpg" alt="港湾构图"><figcaption><span>港湾构图</span><small>明暗与色彩</small></figcaption></figure><figure class="card lightbox-item"  data-desc="内外景明暗稿"><img loading="lazy" src="6.jpg" alt="研究所空间"><figcaption><span>研究所空间</span><small>内外景明暗稿</small></figcaption></figure></div></section>
+
+    
+    <section id="characters" class="section">
+      <div class="section-head">
+        <div class="section-banner" id="bannerCharacters">
+          <img src="9.jpg" alt="角色设计标题头图" />
+          <div class="banner-shade"></div>
+          <div class="banner-title">
+            <span class="num">03</span>
+            <h2>角色设计</h2>
+            <p>从一枚晶石、一只罗盘和一团火焰，认识三位旅人。</p>
+          </div>
+          <button class="banner-replace" type="button" data-banner="bannerCharacters">✎ 替换头图</button>
+          <input class="banner-file" type="file" accept="image/*" data-banner="bannerCharacters" hidden />
+        </div>
+      </div>
+
+      
+      <div class="gallery grid-3"><figure class="card portrait char-card"><div class="char-img-wrap"><img src="Akasha_Signature.png" alt="阿卡夏"></div><figcaption><span>Akasha</span><small>见习研究员</small></figcaption><template class="char-detail-data"><div class="char-image" data-label="角色插画" data-src="r1.jpg"></div><div class="char-image" data-label="头像" data-src="Akasha_Signature.png"></div><div class="char-field" data-label="人物小传">阿卡夏 · 喜欢地质学的港口女孩。她没有魔力，却能一连几个小时比对矿样。</div><div class="char-field" data-label="服饰与纹样">白花和红发带衬着短发，头像框顶端的蓝晶簇呼应手里的矿石。</div><div class="char-color-card" data-label="角色色卡"><div class="char-color" data-name="主色" data-value="#286e76"></div><div class="char-color" data-name="辅色" data-value="#b44734"></div><div class="char-color" data-name="点缀" data-value="#87cfe2"></div></div></template></figure><figure class="card portrait char-card"><div class="char-img-wrap"><img src="Kane_Signature.png" alt="凯恩"></div><figcaption><span>Kane</span><small>异星来客</small></figcaption><template class="char-detail-data"><div class="char-image" data-label="角色插画" data-src="r0.jpg"></div><div class="char-image" data-label="头像" data-src="Kane_Signature.png"></div><div class="char-field" data-label="人物小传">凯恩 · 擅长观察当地人的生活习惯，独自来到莱缇亚调查这里的历史和民俗。</div><div class="char-field" data-label="服饰与纹样">深蓝斗篷用宝石扣住，罗盘和绳结分别落在头像框的上下两端。</div><div class="char-color-card" data-label="角色色卡"><div class="char-color" data-name="主色" data-value="#202940"></div><div class="char-color" data-name="辅色" data-value="#be9353"></div><div class="char-color" data-name="点缀" data-value="#247f86"></div></div></template></figure><figure class="card portrait char-card"><div class="char-img-wrap"><img src="Arcaid_Signature.png" alt="阿尔凯德"></div><figcaption><span>Arcaid</span><small>魔法师</small></figcaption><template class="char-detail-data"><div class="char-image" data-label="角色插画" data-src="r2.jpg"></div><div class="char-image" data-label="头像" data-src="Arcaid_Signature.png"></div><div class="char-field" data-label="人物小传">阿尔凯德 · 开朗直率，一谈到术式就格外认真。原定与凯恩同行的她，临时转赴另一个世界。</div><div class="char-field" data-label="服饰与纹样">宽檐草帽缀着花和琥珀色坠饰，火焰与星环围住红蓝异色的双眼。</div><div class="char-color-card" data-label="角色色卡"><div class="char-color" data-name="主色" data-value="#da662f"></div><div class="char-color" data-name="辅色" data-value="#165751"></div><div class="char-color" data-name="点缀" data-value="#edbd69"></div></div></template></figure></div></section>
+
+    
+    <section id="ui" class="section"><div class="section-head"><div class="section-banner"><img src="12.jpg" alt=""><div class="banner-shade"></div><div class="banner-title"><span class="num">04</span><h2>游戏界面</h2><p>从港口启程，翻开旅人的航海日志。</p></div></div></div><div class="gallery duo"><figure class="card lightbox-item" id="ui-1" data-desc="标题界面"><img loading="lazy" src="1.jpg" alt="开始旅程"><figcaption><span>开始旅程</span><small>标题界面</small></figcaption></figure><figure class="card lightbox-item" id="ui-4" data-desc="关卡选择"><img loading="lazy" src="4.jpg" alt="旅程章节"><figcaption><span>旅程章节</span><small>关卡选择</small></figcaption></figure><figure class="card lightbox-item" id="ui-2" data-desc="角色档案"><img loading="lazy" src="2.jpg" alt="阿卡夏"><figcaption><span>阿卡夏</span><small>角色档案</small></figcaption></figure><figure class="card lightbox-item" id="ui-r1" data-desc="藏品收集"><img loading="lazy" src="r1.jpg" alt="矿物图鉴"><figcaption><span>矿物图鉴</span><small>藏品收集</small></figcaption></figure><figure class="card lightbox-item" id="ui-r0" data-desc="任务追踪"><img loading="lazy" src="r0.jpg" alt="航海日志"><figcaption><span>航海日志</span><small>任务追踪</small></figcaption></figure><figure class="card lightbox-item" id="ui-r2" data-desc="限时活动"><img loading="lazy" src="r2.jpg" alt="星轨祭典"><figcaption><span>星轨祭典</span><small>限时活动</small></figcaption></figure><figure class="card lightbox-item" id="ui-3" data-desc="累计奖励"><img loading="lazy" src="3.jpg" alt="每日签到"><figcaption><span>每日签到</span><small>累计奖励</small></figcaption></figure></div></section><section id="video" class="section">
+      <div class="section-head">
+        <div class="section-banner" id="bannerVideo">
+          <img src="10.jpg" alt="宣传视频标题头图" />
+          <div class="banner-shade"></div>
+          <div class="banner-title">
+            <span class="num">05</span>
+            <h2>宣传视频</h2>
+            <p>逆生之潮　 /　 00:30</p>
+          </div>
+          <button class="banner-replace" type="button" data-banner="bannerVideo">✎ 替换头图</button>
+          <input class="banner-file" type="file" accept="image/*" data-banner="bannerVideo" hidden />
+        </div>
+      </div>
+
+      <div class="video-wrap">
+        
+        <video controls playsinline poster="1.jpg">
+          <source
+            src="https://github.com/user-attachments/assets/bc09a3af-af9c-42fd-b2d6-1e048cca9955"
+            type="video/mp4" />
+          你的浏览器不支持 video 标签。
+        </video>
+      </div>
+      
+    </section>
+
+    
+    
+    
+  </main>
+
+  <footer>
+    <p>✦ 逆生之潮 · 学生原创设计作品 ✦</p>
+    
+  </footer>
+
+  
+  <button class="ui-toggle" id="uiToggle" aria-expanded="false">✦ UI 设置</button>
+  <aside class="ui-panel" id="uiPanel" hidden>
+    <div class="ui-panel-head">
+      <h3>UI 风格化</h3>
+      <button class="ui-x" id="uiClose" aria-label="关闭">×</button>
+    </div>
+    <p class="ui-hint">选自己的图片，实时预览。设置只保存在当前浏览器。</p>
+
+    <label class="ui-field">站点 Logo
+      <input type="file" data-target="logo" accept="image/*" />
+    </label>
+    <label class="ui-field">首屏背景
+      <input type="file" data-target="hero" accept="image/*" />
+    </label>
+    <label class="ui-field">世界架构头图
+      <input type="file" data-target="bannerWorld" accept="image/*" />
+    </label>
+    <label class="ui-field">场景设计头图
+      <input type="file" data-target="bannerScenes" accept="image/*" />
+    </label>
+    <label class="ui-field">角色设计头图
+      <input type="file" data-target="bannerCharacters" accept="image/*" />
+    </label>
+    <label class="ui-field">宣传视频头图
+      <input type="file" data-target="bannerVideo" accept="image/*" />
+    </label>
+    <label class="ui-field">主强调色
+      <input type="color" data-color="--gold" value="#d8b46a" />
+    </label>
+
+    <button class="ui-reset" id="uiReset">恢复默认</button>
+    <p class="ui-foot">建议每张图 &lt; 1MB，避免浏览器存储空间不足。</p>
+  </aside>
+
+  
+  <div id="charModal" class="char-modal" hidden>
+    <button class="char-modal-close" aria-label="关闭">×</button>
+    <div class="char-modal-panel">
+      <div class="char-modal-media">
+        <div id="charImgTabs" class="char-img-tabs"></div>
+        <img id="charModalImg" class="char-modal-img" src="" alt="" />
+        <p id="charImgLabel" class="char-img-label"></p>
+        
+        <div id="charColorStrip" class="char-color-strip" hidden></div>
+      </div>
+      <div class="char-modal-side">
+        <h3 id="charModalName"></h3>
+        <p id="charModalRole" class="char-modal-role"></p>
+        <div class="char-slogan-row">
+          <blockquote id="charSlogan" class="char-slogan" hidden></blockquote>
+          <div id="charVoiceWrap" class="char-voice-wrap" hidden>
+            <button id="charVoiceBtn" class="char-voice-btn" type="button">▶ 听角色的声音</button>
+            <audio id="charVoiceAudio" preload="none"></audio>
+          </div>
+        </div>
+        <div id="charInfoTabs" class="char-info-tabs"></div>
+        <div id="charInfoBody" class="char-info-body"></div>
+        
+        <details class="work-behind" id="charBehind" hidden>
+          <summary class="work-behind-label">✦ 创作花絮</summary>
+          <p class="work-behind-text" id="charBehindText"></p>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  
+  <div id="lightbox" class="lightbox" hidden>
+    <button class="lightbox-close" aria-label="关闭">×</button>
+    <img id="lightbox-img" src="" alt="" />
+    <div class="lightbox-info">
+      <p id="lightbox-cap"></p>
+      <p id="lightbox-desc" class="lightbox-desc" hidden></p>
+      <div id="lightbox-keywords" class="lightbox-keywords" hidden></div>
+      
+      <details class="work-behind" id="lightboxBehind" hidden>
+        <summary class="work-behind-label">✦ 创作花絮</summary>
+        <p class="work-behind-text" id="lightboxBehindText"></p>
+      </details>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
